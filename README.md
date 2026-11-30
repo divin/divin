@@ -18,6 +18,8 @@ When I need a break from my own infrastructure, I dabble in **music**, **drawing
 - [**Koemichi**](https://github.com/divin/koemichi) — routes Koebako transcripts into memo and journal notes.
 - [**Guai**](https://github.com/divin/guai) — privacy-friendly health tracker built around a [Pebble smartwatch](https://repebble.com/watch), with wrist-based check-ins.
 - [**Tana**](https://github.com/divin/tana) — self-hosted watch-history tracker for [Jellyfin](https://jellyfin.org/).
+- [**Koku**](https://github.com/divin/koku) — tiny self-hosted time tracker: one card per activity, play/pause/stop, SQLite.
+- [**Tenkatsu**](https://github.com/divin/tenkatsu) — stateless multilanguage proofreading powered by your own local LLM.
 - [**Memento Mori API**](https://github.com/divin/memento-mori-api) — FastAPI service that computes life statistics (weeks left, percentage lived).
 
 ## 🎮 Games
